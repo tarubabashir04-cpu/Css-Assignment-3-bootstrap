@@ -12,71 +12,38 @@
 <body>
 
     <div class="container-fluid px-0 ">
-        <div class="cantainer  px-0 box  ">
-            <nav class="navbar lg:navbar-expand nav-color my-5 px-0 rounded-9">
+        <div class="container  px-0 box ">
+            <nav class="navbar lg:navbar-expand nav-color my-5 px-0 rounded-9 ">
                 <div class="container-fluid  ">
-                    <a class="navbar-brand" href="#"> <img src="Logo.png" alt=""></a>
+                 <img src="Logo.png" alt="">
                     <button class="btn-icon navbar-toggler fg-white" type="button" data-bs-toggle="drawer"
                         data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
                         <span class="navbar-toggler-icon" aria-hidden="true"></span>
                     </button>
-                    <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                    <dialog class="drawer drawer-end nav-color" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
                         <div class="drawer-header">
-                            <h5 class="drawer-title " id="navbarDrawerLabel">Menu</h5>
-                            <button type="button" class="btn-close" data-bs-dismiss="drawer"
+                            <h5 class="drawer-title fg-white " id="navbarDrawerLabel">Menu</h5>
+                            <button type="button" class="btn-close fg-white" data-bs-dismiss="drawer"
                                 aria-label="Close"></button>
                         </div>
 
                         <div class="drawer-body mb-2 md:mb-0 fg-black">
 
-                            <ul class="nav navbar-nav mx-auto lg:d-none flex-grow-0 text-center">
+                            <ul class="nav navbar-nav mx-auto   flex-grow-0 text-center">
 
-                                <li class="nav-item">
-                                    <a class="nav-link active fg-black " aria-current="page" href="#">Home</a>
+                                <li class="nav-item ">
+                                    <a class="nav-link active fg-white my-li" aria-current="page" href="#">Home</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link  fg-black" href="#">Skills</a>
+                                    <a class="nav-link  fg-white" href="#skills">Skills</a>
                                 </li>
                                 <li class="nav-item">
-                                    <button class="nav-link  fg-black" type="button" data-bs-toggle="menu"
-                                        aria-expanded="false">
-                                        Portfolio
-                                    </button>
-                                    <div class="menu">
-                                        <a class="menu-item" href="#">Action</a>
-                                        <a class="menu-item" href="#">Another action</a>
-                                        <hr class="menu-divider">
-                                        <a class="menu-item" href="#">Something else here</a>
-                                    </div>
+                                   <a class="nav-link  fg-white" href="#Portfolio"> Portfolio</a>
+                                   
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link disabled  fg-black sm:fg-emphasis-inverse"
-                                        aria-disabled="true">Blog</a>
-                                </li>
-                            </ul>
-                            <ul class="nav navbar-nav mx-auto d-none lg:d-flex flex-grow-0 text-center">
-
-                                <li class="nav-item">
-                                    <a class="nav-link active fg-white " aria-current="page" href="#">Home</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link  fg-white" href="#">Skills</a>
-                                </li>
-                                <li class="nav-item">
-                                    <button class="nav-link  fg-white" type="button" data-bs-toggle="menu"
-                                        aria-expanded="false">
-                                        Portfolio
-                                    </button>
-                                    <div class="menu">
-                                        <a class="menu-item" href="#">Action</a>
-                                        <a class="menu-item" href="#">Another action</a>
-                                        <hr class="menu-divider">
-                                        <a class="menu-item" href="#">Something else here</a>
-                                    </div>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link disabled  fg-white sm:fg-emphasis-inverse"
-                                        aria-disabled="true">Blog</a>
+                                    <a class="nav-link   fg-white sm:fg-emphasis-inverse"
+                                        aria-disabled="true" href="#blog">Blog</a>
                                 </li>
                             </ul>
                             <button type="button" class="btn-solid button fg-white btn-sm ">Contact</button>
@@ -84,9 +51,232 @@
                     </dialog>
                 </div>
             </nav>
+
         </div>
     </div>
+    <!-------------------------------- hero-section------------------------------------>
+    <div class="container-fluid ">
+        <div class="container ">
+            <div class="row d-flex justify-content-center  align-items-center">
+                <div class="col-10 sm:col-9 md:col-8 lg:col-5 mt-12"> <img class="first-img w-100 mx-w-100 "
+                        src="Group 23@2x.png" alt="">
+                    <p class=" pt-8 fs-xs text  my-text  max-w-100">I am a UI/UX Designer, I like to make interfaces
+                        simple and
+                        aesthetically pleasing for users; The idea is not to create an interface for creating it, it is
+                        that users prefer you because your product is easy to use.
+                    </p>
+                    <img class="w-10 my-btn" src="Button.svg" alt="">
+                    <img src="Arrow_01.svg " class="d-inline w-6 arrow" alt="">
+                </div>
 
+                <div class=" d-none lg:col-7   lg:d-block"><img class="w-100 mt-12 hero-img " src="Allura UI Windows (1).png"
+                        alt=""></div>
+            </div>
+        </div>
+    </div>
+    <!------------------------ skills-------------------------- -->
+    <div class="container-fluid mt-12  ">
+        <div class="container ">
+            <div class="body  " id="skills">
+                <img class="card-header w-10" src="Skills.png" alt="">
+                <hr class="mt-12">
+                <div class="card-body mt-12">
+                    <div class="row row-cols-2 md:row-cols-4 lg:row-cols-4 g-6 ">
+                        <div class=" d-flex justify-content-center mt-7">
+                            <div class=" col  d-flex justify-content-center flex-column align-items-center">
+                                <div class="circle rounded-circle d-flex justify-content-center align-items-center   "
+                                    role="progressbar" aria-label="Progress" aria-valuenow="90" aria-valuemin="0"
+                                    aria-valuemax="100 ">
+
+                                    <div
+                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        90%
+                                    </div>
+
+                                </div>
+                                <p class="text-center w-5 pt-4"> Figma / Adobe XD</p>
+
+                            </div>
+                        </div>
+                        <div class=" col d-flex justify-content-center mt-3 ">
+                            <div class=" col  d-flex justify-content-center flex-column align-items-center">
+                                <div class="circle rounded-circle d-flex justify-content-center align-items-center  mobile "
+                                    role="progressbar" aria-label="Progress" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100 ">
+
+                                    <div
+                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        80%
+                                    </div>
+                                </div>
+                                <p class="text-center w-5 pt-6">UI Desing </p>
+                            </div>
+                        </div>
+                        <div class=" col d-flex justify-content-center mt-7  ">
+                            <div class=" col  d-flex justify-content-center flex-column align-items-center">
+                                <div class="circle rounded-circle d-flex justify-content-center align-items-center mobile "
+                                    role="progressbar" aria-label="Progress" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100 ">
+
+                                    <div
+                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        80%
+                                    </div>
+                                </div>
+                                <p class="text-center w-5 pt-6">Information Architecture </p>
+                            </div>
+                        </div>
+                        <div class=" col d-flex justify-content-center mt-3">
+                            <div class=" col  d-flex justify-content-center flex-column align-items-center ">
+                                <div class="circle rounded-circle d-flex justify-content-center align-items-center mobile-2 "
+                                    role="progressbar" aria-label="Progress" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100 ">
+
+                                    <div
+                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        75%
+                                    </div>
+                                </div>
+                                <p class="text-center w-5 pt-6">UX Desing</p>
+                            </div>
+                        </div>
+
+                        <div class=" col d-flex justify-content-center mt-7">
+                            <div class=" col  d-flex justify-content-center flex-column align-items-center ">
+                                <div class="circle rounded-circle d-flex justify-content-center align-items-center  mobile-2"
+                                    role="progressbar" aria-label="Progress" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100 ">
+
+                                    <div
+                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        75%
+                                    </div>
+                                </div>
+                                <p class="text-center w-5 pt-6">Prototyping</p>
+                            </div>
+                        </div>
+                        <div class=" col d-flex justify-content-center mt-5">
+                            <div class=" col  d-flex justify-content-center flex-column align-items-center ">
+                                <div class="circle rounded-circle d-flex justify-content-center align-items-center mobile-2"
+                                    role="progressbar" aria-label="Progress" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100 ">
+
+                                    <div
+                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        75%
+                                    </div>
+                                </div>
+                                <p class="text-center w-5 pt-6">Box Model</p>
+                            </div>
+                        </div>
+                        <div class=" col d-flex justify-content-center mt-3">
+                            <div class=" col  d-flex justify-content-center flex-column align-items-center">
+                                <div class="circle rounded-circle d-flex justify-content-center align-items-center mobile-2"
+                                    role="progressbar" aria-label="Progress" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100">
+
+                                    <div
+                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        75%
+                                    </div>
+                                </div>
+                                <p class="text-center  pt-4">Business Model Canvas</p>
+                            </div>
+                        </div>
+                        <div class=" col d-flex justify-content-center mt-7">
+                            <div class=" col  d-flex justify-content-center flex-column align-items-center">
+                                <div class="circle rounded-circle d-flex justify-content-center align-items-center mobile-2"
+                                    role="progressbar" aria-label="Progress" aria-valuenow="75" aria-valuemin="0"
+                                    aria-valuemax="100 ">
+
+                                    <div
+                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        75%
+                                    </div>
+                                </div>
+                                <p class="text-center w-5 pt-6">Desing Systems</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+        </div>
+
+    </div>
+    <!---------------------------------------- About--------------------------------------- -->
+    <div class="container-fluid">
+        <div class="container ">
+            <div class="nav-color w-100 h-80 d-flex justify-content-center align-items-center lol flex-column"><img class="mt-12" src="AboutMe.svg" alt=""><img
+                    src="Group 28 (1).png" alt="" class=" w-75 about-card"> <img src="Highlight_04.png"
+                    class="d-inline w-7 highlight " alt=""> <img src="Patron de Puntos.png " class="highlight-2" alt="">
+            </div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#1b1c37" fill-opacity="1"
+                    d="M0,128L60,144C120,160,240,192,360,202.7C480,213,600,203,720,176C840,149,960,107,1080,122.7C1200,139,1320,213,1380,250.7L1440,288L1440,0L1380,0C1320,0,1200,0,1080,0C960,0,840,0,720,0C600,0,480,0,360,0C240,0,120,0,60,0L0,0Z">
+                </path>
+            </svg>
+        </div>
+    </div>
+    <!-------------------------------- portfolio -------------------------------------->
+    <div class="container-fluid underline-main ">
+        <div class="container">
+            <div id="Portfolio">
+                <img class="w-12" src="Portfolio.png" alt="">
+            </div>
+            <div id="carouselMultiple" class="carousel slide mt-12" data-bs-ends="stop"
+                style="--bs-carousel-items: 3; --bs-carousel-items-gap: 1rem;">
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active port-box"><img src="Tareta Eventos premium.svg"
+                            class="d-block w-100 rounded-5 port-img" alt="...">
+                        </div>
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium (2).svg" class="d-block w-100 rounded-5  port-img"
+                            alt="...">
+                    </div>
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium.svg" class="d-block w-100 rounded-5  port-img"
+                            alt="...">
+                    </div>
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium (2).svg" class="d-block w-100 rounded-5  port-img"
+                            alt="...">
+                    </div>
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium.svg" class="d-block w-100 rounded-5  port-img"
+                            alt="...">
+                    </div>
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium (2).svg" class="d-block w-100 rounded-5  port-img"
+                            alt="...">
+                    </div>
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium.svg" class="d-block w-100 rounded-5  port-img"
+                            alt="...">
+                    </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center">
+
+                    <div>
+                        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple"
+                            data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselMultiple"
+                            data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!---------------------------------------- footer------------------------ -->
+    <div class="container-fluid mt-12">
+        <div class="container ">
+<footer class="footer d-flex justify-content-center align-items-center pb-5 pt-4 "><div><img class="w-10" src="Social Networks.png" alt=""><img 
+ class="page"   src="Patron de Puntos (1).png" alt=""></div>
+</footer><p class="text-center last ">Cristian David Muñoz Camayo @tianmunooz © 2022</p>
+        </div>
+    </div>
     <script src="bootstrap-6.0.0-alpha.2-dist/js/bootstrap.js"></script>
 </body>
 

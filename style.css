@@ -1,3 +1,11 @@
+.nav-link{
+  transition: rgb(173, 112, 243) 1.1 ease ;
+}
+.nav-link:hover{
+    color: #b991e7;
+    transform: scale(0.8);
+}
+
 .nav-color{
     background-color: #1B1C37;
 }
@@ -5,9 +13,124 @@
     background-color: #5D5FEF;
 }
 .box{
-width: 87%;
+width: 85%;
 justify-self: center;
+ animation-name: hero ;
+    animation-duration: 0.9s;
+}
+.hero-img{
+     animation-name: hero ;
+    animation-duration: 0.9s;
+}
+.arrow{
+      animation-name: hero ;
+    animation-duration: 0.9s;
+}
+.my-btn{
+      animation-name: hero ;
+    animation-duration: 0.9s;
+}
+ .my-text{
+  margin-right: 20%;
+  width: 28rem;
+   animation-name: hero ;
+    animation-duration: 0.9s;
+ }
+ .first-img{
+    animation-name: hero ;
+    animation-duration: 0.9s;
+ }
+  body{
+    background: #f5ebeb;
+background: linear-gradient(266deg, rgba(245, 235, 235, 1) 1%, rgba(255, 255, 255, 1) 55%, rgba(255, 252, 252, 1) 59%, rgba(245, 237, 237, 1) 98%);
+  } 
+ @keyframes hero {
+    from{ 
+        opacity: 0;
+        transform: translateY(20px);
 
+    }
+    to{
+          opacity: 1;
+        transform: translateY(0);
+    }
+ }
+ .about-card{
+    transition: transform 0.6s ease;
+    box-shadow: 0.7s ease;
+ }
+ .about-card:hover{
+    transform: translate(-9px);
+    box-shadow: 0 12px 12px #232441 ;
+ }
+
+ 
+.circle {
+  width: 150px;
+  height: 150px;
+  background: conic-gradient(#8136f8 90%, #e9ecef 0);
+  transition: transform 0.5s ease;
+}
+.circle:hover{
+    transform: scale(1.05);
+}
+.port-img{
+    transition: transform 0.6s ease;
+}
+.port-box{
+    overflow: hidden;
+    border-radius: 3rem;
+}
+.port-box:hover .port-img{
+  transform: scale(1.05);
+}
+.mobile{
+ width: 150px;
+  height: 150px;
+  background: conic-gradient(#8136f8 80%, #e9ecef 0);
+}
+.mobile-2{
+     width: 150px;
+  height: 150px;
+  background: conic-gradient(#8136f8 75%, #e9ecef 0);
 }
 
-    
+.inside {
+  width: 100px;
+  height: 100px;
+ 
+}
+.lol{
+    position: relative;
+}
+.highlight{
+    position: absolute;
+    left: 80%;
+    top: 20%;
+}
+.highlight-2{
+      position: absolute;
+    left: 90%;
+    top: 85%;
+
+}
+.underline-main{
+    position: relative; 
+}
+.underline{
+    position: absolute;
+    top: 16%;
+    left: 15%;
+}
+.footer{
+background-color: #EDEEFF;
+position: relative;
+}
+.last{
+    background-color: #EDEEFF;
+}
+
+.page{
+    position: absolute;
+    left: 90%;
+}
