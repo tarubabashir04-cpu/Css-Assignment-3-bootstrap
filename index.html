@@ -1,10 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light
+">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> CSS assignment 3 / Bootstrap </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="bootstrap-6.0.0-alpha.2-dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -15,7 +19,7 @@
         <div class="container  px-0 box ">
             <nav class="navbar lg:navbar-expand nav-color my-5 px-0 rounded-9 ">
                 <div class="container-fluid  ">
-                 <img src="Logo.png" alt="">
+                    <img src="Logo.png" alt="">
                     <button class="btn-icon navbar-toggler fg-white" type="button" data-bs-toggle="drawer"
                         data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
                         <span class="navbar-toggler-icon" aria-hidden="true"></span>
@@ -32,18 +36,18 @@
                             <ul class="nav navbar-nav mx-auto   flex-grow-0 text-center">
 
                                 <li class="nav-item ">
-                                    <a class="nav-link active fg-white my-li" aria-current="page" href="#">Home</a>
+                                    <a class="nav-link active fg-white my-li" aria-current="page" href="#home" id="home">Home</a>
                                 </li>
                                 <li class="nav-item">
                                     <a class="nav-link  fg-white" href="#skills">Skills</a>
                                 </li>
                                 <li class="nav-item">
-                                   <a class="nav-link  fg-white" href="#Portfolio"> Portfolio</a>
-                                   
+                                    <a class="nav-link  fg-white" href="#Portfolio"> Portfolio</a>
+
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link   fg-white sm:fg-emphasis-inverse"
-                                        aria-disabled="true" href="#blog">Blog</a>
+                                    <a class="nav-link   fg-white sm:fg-emphasis-inverse" aria-disabled="true"
+                                        href="#blog">Blog</a>
                                 </li>
                             </ul>
                             <button type="button" class="btn-solid button fg-white btn-sm ">Contact</button>
@@ -60,7 +64,8 @@
             <div class="row d-flex justify-content-center  align-items-center">
                 <div class="col-10 sm:col-9 md:col-8 lg:col-5 mt-12"> <img class="first-img w-100 mx-w-100 "
                         src="Group 23@2x.png" alt="">
-                    <p class=" pt-8 fs-xs text  my-text  max-w-100">I am a UI/UX Designer, I like to make interfaces
+                    <p class=" pt-8 fs-xs text  my-text  max-w-100 fg-black ">I am a UI/UX Designer, I like to make
+                        interfaces
                         simple and
                         aesthetically pleasing for users; The idea is not to create an interface for creating it, it is
                         that users prefer you because your product is easy to use.
@@ -69,8 +74,8 @@
                     <img src="Arrow_01.svg " class="d-inline w-6 arrow" alt="">
                 </div>
 
-                <div class=" d-none lg:col-7   lg:d-block"><img class="w-100 mt-12 hero-img " src="Allura UI Windows (1).png"
-                        alt=""></div>
+                <div class=" d-none lg:col-7   lg:d-block"><img class="w-100 mt-12 hero-img "
+                        src="Allura UI Windows (1).png" alt=""></div>
             </div>
         </div>
     </div>
@@ -89,12 +94,12 @@
                                     aria-valuemax="100 ">
 
                                     <div
-                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        class="inside rounded-circle bg-white d-flex justify-content-center align-items-center ">
                                         90%
                                     </div>
 
                                 </div>
-                                <p class="text-center w-5 pt-4"> Figma / Adobe XD</p>
+                                <p class="text-center w-5 pt-4  fg-black"> Figma / Adobe XD</p>
 
                             </div>
                         </div>
@@ -105,11 +110,11 @@
                                     aria-valuemax="100 ">
 
                                     <div
-                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        class="inside rounded-circle bg-white d-flex justify-content-center align-items-center ">
                                         80%
                                     </div>
                                 </div>
-                                <p class="text-center w-5 pt-6">UI Desing </p>
+                                <p class="text-center w-5 pt-6  fg-black">UI Desing </p>
                             </div>
                         </div>
                         <div class=" col d-flex justify-content-center mt-7  ">
@@ -119,11 +124,11 @@
                                     aria-valuemax="100 ">
 
                                     <div
-                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        class="inside rounded-circle bg-white d-flex justify-content-center align-items-center ">
                                         80%
                                     </div>
                                 </div>
-                                <p class="text-center w-5 pt-6">Information Architecture </p>
+                                <p class="text-center w-5 pt-6  fg-black">Information Architecture </p>
                             </div>
                         </div>
                         <div class=" col d-flex justify-content-center mt-3">
@@ -133,11 +138,11 @@
                                     aria-valuemax="100 ">
 
                                     <div
-                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        class="inside rounded-circle bg-white d-flex justify-content-center align-items-center ">
                                         75%
                                     </div>
                                 </div>
-                                <p class="text-center w-5 pt-6">UX Desing</p>
+                                <p class="text-center w-5 pt-6  fg-black">UX Desing</p>
                             </div>
                         </div>
 
@@ -148,11 +153,11 @@
                                     aria-valuemax="100 ">
 
                                     <div
-                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        class="inside rounded-circle bg-white d-flex justify-content-center align-items-center ">
                                         75%
                                     </div>
                                 </div>
-                                <p class="text-center w-5 pt-6">Prototyping</p>
+                                <p class="text-center w-5 pt-6  fg-black">Prototyping</p>
                             </div>
                         </div>
                         <div class=" col d-flex justify-content-center mt-5">
@@ -162,11 +167,11 @@
                                     aria-valuemax="100 ">
 
                                     <div
-                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        class="inside rounded-circle bg-white d-flex justify-content-center align-items-center ">
                                         75%
                                     </div>
                                 </div>
-                                <p class="text-center w-5 pt-6">Box Model</p>
+                                <p class="text-center w-5 pt-6  fg-black">Box Model</p>
                             </div>
                         </div>
                         <div class=" col d-flex justify-content-center mt-3">
@@ -176,11 +181,11 @@
                                     aria-valuemax="100">
 
                                     <div
-                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        class="inside rounded-circle bg-white d-flex justify-content-center align-items-center ">
                                         75%
                                     </div>
                                 </div>
-                                <p class="text-center  pt-4">Business Model Canvas</p>
+                                <p class="text-center  pt-4  fg-black">Business Model Canvas</p>
                             </div>
                         </div>
                         <div class=" col d-flex justify-content-center mt-7">
@@ -190,11 +195,11 @@
                                     aria-valuemax="100 ">
 
                                     <div
-                                        class="inside rounded-circle bg-body d-flex justify-content-center align-items-center ">
+                                        class="inside rounded-circle bg-white d-flex justify-content-center align-items-center ">
                                         75%
                                     </div>
                                 </div>
-                                <p class="text-center w-5 pt-6">Desing Systems</p>
+                                <p class="text-center w-5 pt-6  fg-black">Desing Systems</p>
                             </div>
                         </div>
                     </div>
@@ -207,9 +212,10 @@
     <!---------------------------------------- About--------------------------------------- -->
     <div class="container-fluid">
         <div class="container ">
-            <div class="nav-color w-100 h-80 d-flex justify-content-center align-items-center lol flex-column"><img class="mt-12" src="AboutMe.svg" alt=""><img
-                    src="Group 28 (1).png" alt="" class=" w-75 about-card"> <img src="Highlight_04.png"
-                    class="d-inline w-7 highlight " alt=""> <img src="Patron de Puntos.png " class="highlight-2" alt="">
+            <div class="nav-color w-100 h-80 d-flex justify-content-center align-items-center lol flex-column"><img
+                    class="mt-12" src="AboutMe.svg" alt=""><img src="Group 28 (1).png" alt="" class=" w-75 about-card">
+                <img src="Highlight_04.png" class="d-inline w-7 highlight " alt=""> <img src="Patron de Puntos.png "
+                    class="highlight-2" alt="">
             </div>
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
                 <path fill="#1b1c37" fill-opacity="1"
@@ -230,24 +236,24 @@
                 <div class="carousel-inner">
                     <div class="carousel-item active port-box"><img src="Tareta Eventos premium.svg"
                             class="d-block w-100 rounded-5 port-img" alt="...">
-                        </div>
-                    <div class="carousel-item port-box"><img src="Tareta Eventos premium (2).svg" class="d-block w-100 rounded-5  port-img"
-                            alt="...">
                     </div>
-                    <div class="carousel-item port-box"><img src="Tareta Eventos premium.svg" class="d-block w-100 rounded-5  port-img"
-                            alt="...">
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium (2).svg"
+                            class="d-block w-100 rounded-5  port-img" alt="...">
                     </div>
-                    <div class="carousel-item port-box"><img src="Tareta Eventos premium (2).svg" class="d-block w-100 rounded-5  port-img"
-                            alt="...">
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium.svg"
+                            class="d-block w-100 rounded-5  port-img" alt="...">
                     </div>
-                    <div class="carousel-item port-box"><img src="Tareta Eventos premium.svg" class="d-block w-100 rounded-5  port-img"
-                            alt="...">
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium (2).svg"
+                            class="d-block w-100 rounded-5  port-img" alt="...">
                     </div>
-                    <div class="carousel-item port-box"><img src="Tareta Eventos premium (2).svg" class="d-block w-100 rounded-5  port-img"
-                            alt="...">
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium.svg"
+                            class="d-block w-100 rounded-5  port-img" alt="...">
                     </div>
-                    <div class="carousel-item port-box"><img src="Tareta Eventos premium.svg" class="d-block w-100 rounded-5  port-img"
-                            alt="...">
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium (2).svg"
+                            class="d-block w-100 rounded-5  port-img" alt="...">
+                    </div>
+                    <div class="carousel-item port-box"><img src="Tareta Eventos premium.svg"
+                            class="d-block w-100 rounded-5  port-img" alt="...">
                     </div>
                 </div>
                 <div class="d-flex justify-content-between align-items-center">
@@ -272,11 +278,18 @@
     <!---------------------------------------- footer------------------------ -->
     <div class="container-fluid mt-12">
         <div class="container ">
-<footer class="footer d-flex justify-content-center align-items-center pb-5 pt-4 "><div><img class="w-10" src="Social Networks.png" alt=""><img 
- class="page"   src="Patron de Puntos (1).png" alt=""></div>
-</footer><p class="text-center last ">Cristian David Muñoz Camayo @tianmunooz © 2022</p>
+           
+            <footer class="footer d-flex justify-content-center align-items-center pb-5 pt-4 ">
+               <div>     <a href="#home">   <i class="fa-solid fa-house fg-black mt-3 me-4"></i></a> <img class="w-10 ms-3" src="Social Networks.png" alt="">
+                    <img class="page" src="Patron de Puntos (1).png" alt="">
+                </div>
+            </footer>
+      <p class="text-center last ">Cristian David Muñoz Camayo @tianmunooz © 2022</p>  
+             
         </div>
+      
     </div>
+     
     <script src="bootstrap-6.0.0-alpha.2-dist/js/bootstrap.js"></script>
 </body>
 
